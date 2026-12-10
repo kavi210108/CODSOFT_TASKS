@@ -1,1 +1,1 @@
-This is version from conflict branch
+This is the final resolved version.
